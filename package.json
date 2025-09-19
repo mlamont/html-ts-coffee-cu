@@ -1,0 +1,6 @@
+{
+	"dependencies": {
+		"typescript": "^5.9.2",
+		"viem": "^2.37.6"
+	}
+}
